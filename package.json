@@ -6,8 +6,8 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "node init && turbo dev",
-    "build": "node init && turbo build",
+    "dev": "turbo dev",
+    "build": "turbo build",
     "lint": "turbo lint",
     "db:up": "docker compose up -d postgres redis",
     "db:migrate": "npm run prisma:migrate -w @relay/api",
